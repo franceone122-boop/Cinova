@@ -1,0 +1,6 @@
+{
+  "name": "VIDORA",
+  "description": "Private video hosting, chunked cloud storage, and browser-native streaming powered by Appwrite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
